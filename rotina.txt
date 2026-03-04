@@ -1,0 +1,8 @@
+12:25 arrumar o material, pega-los e guarda-los na bolsa 
+12:35 sair da sala de aula e se dirigir ate a saída da escola 
+12:40 sair da escola pelo portão principal. Caminhar ate a avenida Goiás ate chegar em um ponto de ônibus 
+12:50 parar no ponto de ônibus, esperar um dos seguintes ônibus: 01,03, 04, 05, 06, 07, 08 e ou 09. Assim que um desses ônibus chegar, dar sinal para ele parar, e subir no ônibus 
+13:00 ficar no ônibus ate que ele passe da praça da bíblia, assim que ele passar da passa da bíblia aperte o botão de parada e espere ate que o ônibus pare, assim que ele parar, desça pela porta de saída 
+13:05 assim que descer caminhe ate a faixa de pedestre, espere o sinal ficar verde para os pedestres e atravesse, assim que chegar do outro lado vai ter uma rampa, desça, caminhe ate a faixa e atravesse caso o sinal para pedestre esteja verde, caso não, espere-o ficar, assim que ficar atravesse.
+13:10 assim que chegar do outro lado, caminha em direção reta sentido o posto, caminhe ate o final da rua e vire a direita. Pare assim que chegar na escola Senai.
+13:15 entre pela primeira porta a direita, espere que a porta seja aberta e entre. Caminhe ate a catraca e pegue em sua bolsa, vá para o bolso direito e pegue sua carteirinha, pegue ela com o QR code virado para baixo e o direcione para o leitor d QR code na catraca, olha para o leitor enquanto passa o QR code e quando aparecer a identificação em verde, passe pela catraca   
